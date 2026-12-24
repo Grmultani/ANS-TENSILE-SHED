@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#FFFFFF" />
+  <rect x="8" y="24" width="2.2" height="24" fill="#374151" />
+  <rect x="53.8" y="14" width="2.2" height="26" fill="#374151" />
+  <path d="M10 24 Q24 29 38 24 Q28 28 20 34 Q15 28 10 24 Z" fill="#0A2A5E" />
+  <path d="M21 34 Q38 26 54 15 Q48 26 54 38 Q38 29 21 34 Z" fill="#6B7280" />
+  <text x="32" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="13" letter-spacing="1">
+    <tspan fill="#0A2A5E">AN</tspan><tspan fill="#6B7280">S</tspan>
+  </text>
+</svg>

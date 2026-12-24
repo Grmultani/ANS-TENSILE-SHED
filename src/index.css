@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #f4fbf8;
+  --bg-surface: #ffffff;
+  --text-primary: #0f172a;
+  --text-body: #334155;
+  --border-subtle: rgba(5, 150, 105, 0.18);
+  --brand-green: #059669;
+  --brand-green-light: #10b981;
+  --brand-sky: #0284c7;
+}
+
+.dark {
+  --bg-page: #f4fbf8;
+  --bg-surface: #ffffff;
+  --text-primary: #0f172a;
+  --text-body: #334155;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #0f172a;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+  }
+}
+
+/* Bright Emerald Green & Sky Blue Light Theme — NO dark blue anywhere */
+.bg-cream {
+  background-color: #f4fbf8;
+}
+.bg-white {
+  background-color: #ffffff;
+}
+.bg-navy,
+.bg-\[\#071630\] {
+  background: linear-gradient(135deg, #059669 0%, #0284c7 100%);
+}
+.bg-navy h1,
+.bg-navy h2,
+.bg-navy h3,
+.bg-navy h4,
+.bg-navy p,
+.bg-navy span,
+.bg-navy a,
+.bg-navy li,
+.bg-\[\#071630\] h1,
+.bg-\[\#071630\] h2,
+.bg-\[\#071630\] h3,
+.bg-\[\#071630\] p,
+.bg-\[\#071630\] span {
+  color: #ffffff;
+}
+.text-navy {
+  color: #0f172a;
+}
+.text-slatebrand {
+  color: #334155;
+}
+.bg-gold {
+  background-color: #10b981;
+}
+.text-gold {
+  color: #059669;
+}
+.text-gold-light {
+  color: #a7f3d0;
+}
+.border-gold {
+  border-color: #10b981;
+}
+
+/* Crisp White Header with Emerald Accent */
+header {
+  background-color: #ffffff;
+  border-bottom: 3px solid #10b981;
+}
+header nav a {
+  color: #0f172a;
+  font-weight: 600;
+}
+header nav a:hover {
+  color: #059669;
+}
+
+/* Crisp Form Inputs */
+input,
+select,
+textarea {
+  background-color: #ffffff;
+  color: #0f172a;
+  border-color: #cbd5e1;
+}
+
+@layer utilities {
+  .whatsapp-pulse {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.55);
+    animation: waPulse 2.2s infinite;
+  }
+
+  @keyframes waPulse {
+    0% {
+      box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.55);
+    }
+    70% {
+      box-shadow: 0 0 0 16px rgba(16, 185, 129, 0);
+    }
+    100% {
+      box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+    }
+  }
+}
